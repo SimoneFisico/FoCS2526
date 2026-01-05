@@ -1,2 +1,11 @@
 # FoCS2526
-Exam project - course of Foundations of Computer Science - Master Degree in Data Science - University of Milano-Bicocca
+Repo for the exam project  
+**Course**: Foundations of Computer Science  
+Master Degree in **Data Science [FDS02Q]** - University of Milano-Bicocca  
+**AY**: 2025/2026
+
+## In this repo
+
+- [Project guidelines](./Project_guidelines.md)
+- [Data folder](./trendingYT)
+- [Porject Notebook](./TrendingYT_Project.ipynb)
